@@ -1,6 +1,7 @@
 ﻿* [Home](Home)
 * [Introduction](Intro)
 * [Installation guide](Installation)
+    * [Raspberry PI](Installation#installing-p4edge-on-raspberry-pi)
 * [Functions](Functions)
     * [Login](Functions#login-screen)
     * [Wireless Access Point](Functions#ap-page)
