@@ -1,4 +1,4 @@
-﻿# P4Edge
+﻿# P4EDGE - Accessible P4 programmable switches for the edge
 
 ![Logo](./img/P4Edge.png "P4Edge Logo")
 
