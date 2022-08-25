@@ -26,6 +26,7 @@ We use blocklisting, which involves defining which entities should be blocked. S
 The following figure depicts the default setup of a P4Edge node:
 
 ![Default settings of P4Edge](./img/l2switch_setupAPU.png)
+![APU ports](./img/APU-Ports.png)
 
 For more detailed information check the [Simple L2 Switch example](Example-%231---Simple-L2-switch-(default-program))
 
