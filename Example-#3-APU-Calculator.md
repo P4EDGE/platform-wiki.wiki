@@ -3,6 +3,7 @@
 In this example, we use the default settings of P4Edge as depicted in the following figure:
 
 ![Default settings of P4Edge](./img/l2switch_setupAPU.png)
+![APU ports](./img/APU-Ports.png)
 
 This example is based on the P4 tutorial exercise called [calc](https://github.com/p4lang/tutorials/tree/master/exercises/calc).
 Accordingly, this P4 program implements a basic calculator using a custom protocol header written in P4. The header contains an operation to perform and two operands. When the switch receives a calculator packet header encapsulated into an Ethernet frame, it executes the operation on the operands, and encodes the result into the packet, swaps the MAC addresses in the Ethernet frame and returns the frame to the sender.
