@@ -2,7 +2,7 @@
 
 This example shows how P4Edge can be used as a simple stateless firewall or a traffic filter.
 
-The source code of the example is available under [P4Edge examples](/https://github.com/P4EDGE/t4p4s/tree/master/example/sfirewall.p4).
+The source code of the example is available under [P4Edge examples](https://github.com/P4EDGE/examples/tree/main/traffic_filter).
 
 ## How it works
 
