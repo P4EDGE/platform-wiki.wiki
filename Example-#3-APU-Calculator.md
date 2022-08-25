@@ -17,12 +17,10 @@ P4 source code: [calc.p4](https://github.com/P4EDGE/t4p4s/tree/master/examples/c
 Connect the the APU to your local network by plugging an ethernet cable to port 1. Make sure that your computer is connected to the same network, then lookup the IP address assigned to the APU.
 This address can be used in the browser to access the P4Edge UI.
 
-By default APU uses port 3 and port 4. Connect a device to each of these ports, and assign ip addresses to both of these devices.
+Connect the APU a port 2 to port 3, and assign ip address to port 2.
 ```
-Device1:
+APU:
   ifconfig 10.10.10.1/24
-Device2:
-  ifconfig 10.10.10.2/24
 ```
 
 ### Step 2 - Launching the P4 program
@@ -36,7 +34,7 @@ root@P4Edge:~# systemctl restart t4p4s.service
 
 ### Step 3 - Start traffic receiver
 
-You can run the code on Device1 as follows:
+You can run the code on APU as follows:
 
 ```bash
 sudo python3 receiver.py
@@ -52,7 +50,7 @@ This script provides a new prompt for typing basic expressions. If no expression
 ```console
 sudo python3 send.py
 
-Using interface: wlp1s0
+Using interface: enp2s0
 Payload [1 + 2]: 3 + 4
 Sending packet with payload: 3 + 4
 .
