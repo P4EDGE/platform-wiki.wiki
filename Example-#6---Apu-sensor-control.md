@@ -1,5 +1,6 @@
 # Apu sensor control example
 
+P4 source code: [P4Edge examples](https://github.com/P4EDGE/examples/tree/main/sensor_control).
 [Demo video](https://youtu.be/M1x9zTuZMq4)
 
 ## Setup
