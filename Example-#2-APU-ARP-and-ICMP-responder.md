@@ -3,6 +3,7 @@
 In this example, we use the P4Edge setup as depicted in the following figure:
 
 ![P4Edge Setup](./img/l2switch_setupAPU.png)
+![P4Edge Ports](./img/APU-Ports.png)
 
 The P4 program can parse Ethernet, ARP, IPv4, and ICMP (Echo-request) headers. The pipeline consists of two tables implementing the ARP responder and ICMP Echo responder functions.
 

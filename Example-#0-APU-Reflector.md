@@ -7,6 +7,7 @@ This example describes the reflector P4 program running on P4Edge APU with T4P4S
 The following figure depicts the setup used in this example:
 
 ![Default settings of P4Edge](./img/l2switch_setup-APU.png)
+![APU ports](./img/APU-Ports.png)
 
 
 ### Step 1 - Connecting to P4Edge
