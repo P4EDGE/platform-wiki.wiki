@@ -10,7 +10,7 @@ Accordingly, this P4 program implements a basic calculator using a custom protoc
 
 The calculator header is carried over Ethernet, using the Ethernet type `0x1234` to indicate the presence of the header. Table calculator is used to perform the proper calculation on the operands and store the result in one of the header fields. The table only contains constant entries.
 
-P4 source code: [calc.p4](https://github.com/P4EDGE/t4p4s/tree/master/examples/calc.p4)
+P4 source code: [calc.p4](https://github.com/P4EDGE/examples/tree/main/calc)
 
 ### Step 1 - Connecting to P4Edge
 
