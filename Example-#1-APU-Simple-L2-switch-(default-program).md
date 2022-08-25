@@ -11,6 +11,7 @@ P4 source code: [l2switch.p4](https://github.com/P4EDGE/t4p4s/tree/master/exampl
 The following figure depicts the setup used in this example:
 
 ![Default settings of P4Edge](./img/l2switch_setup-APU.png)
+![APU ports](./img/APU-Ports.png)
 
 
 ### Step 1 - Connecting to P4Edge
