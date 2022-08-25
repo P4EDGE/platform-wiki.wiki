@@ -28,7 +28,7 @@ The following figure depicts the default setup of a P4Edge node:
 ![Default settings of P4Edge](./img/l2switch_setupAPU.png)
 ![APU ports](./img/APU-Ports.png)
 
-For more detailed information check the [Simple L2 Switch example](Example-%231---Simple-L2-switch-(default-program))
+For more detailed information check the [Simple L2 Switch example](./Example-%231-APU-Simple-L2-switch-(default-program))
 
 ### Step 1 - Connecting to P4Edge
 
