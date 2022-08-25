@@ -17,12 +17,11 @@ The source code of the example is available under [the examples folder of P4Edge
 Connect the APU to your local network by plugging an ethernet cable into port 1. Make sure that your computer is connected to the same network, then look up the IP address assigned to the APU.
 This address can be used in the browser to access the P4Edge UI.
 
-By default, APU uses port 3 and port 4. Connect a device to each of these ports, and assign ip addresses to both of these devices.
+By default, APU uses port 3 and port 4.
+Connect APU port2 to port 3 via a cable.
 ```
-Device1:
-  ifconfig 10.10.10.1/24
-Device2:
-  ifconfig 10.10.10.2/24
+APU:
+  ifconfig enp2s0 10.10.10.1/24
 ```
 
 ### Step 2 - Launching the P4 program
@@ -43,10 +42,10 @@ systemctl restart t4p4s.service
 t4p4s-p4rtshell arp_icmp
 ```
 
-3. Start sending test traffic to an unused IP address with the same prefix as the one of the DHCP IP pool from your laptop. For example, you can use the ping tool on your laptop:
+3. Start sending test traffic to an unused IP address with the same prefix as the IP of port2. E.g.:
 
 ```bash
-ping -n 100 192.168.4.153
+ping -n 10 10.10.10.20
 ```
 
 Ping reports that the destination is unreachable in the network since there are no replies to the ARP requests.
@@ -55,7 +54,7 @@ In the P4Runtime shell you can insert a table entry into table `arp_exact`:
 
 ```python
 te = table_entry["MyIngress.arp_exact"](action="MyIngress.arp_reply")
-te.match["hdr.arp.dst_ip"] = "192.168.4.153"
+te.match["hdr.arp.dst_ip"] = "10.10.10.20"
 te.action["request_mac"] = "aa:aa:aa:cc:cc:cc"
 te.insert
 ```
@@ -67,7 +66,7 @@ Adding the following entry to table `icmp_responder` will handle ICMP Echo Reque
 ```python
 te = table_entry["MyIngress.icmp_responder"](action="MyIngress.icmp_reply")
 te.match["hdr.ethernet.dstAddr"] = "aa:aa:aa:cc:cc:cc"
-te.match["hdr.ipv4.dstAddr"] = "192.168.4.152/31"
+te.match["hdr.ipv4.dstAddr"] = "10.10.10.0/24"
 te.insert
 ```
 
