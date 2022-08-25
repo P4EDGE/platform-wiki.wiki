@@ -19,7 +19,7 @@
     * [Traffic filter](./Example-%234---Traffic-filter)
     * [Simple stateful firewall](./Example-%235---Simple-stateful-firewall)
 * [Examples for APU target](Examples-for-APU-target)
-    * [Reflector](./Example-%230-APU-Reflector)
+    * [Reflector](./Example-%230-APU-Mirror)
     * [Simple L2 Switch](./Example-%231-APU-Simple-L2-switch-(default-program))
     * [ARP and ICMP responder](./Example-%232-APU-ARP-and-ICMP-responder)
     * [Calculator](./Example-%233-APU-Calculator)
