@@ -1,6 +1,7 @@
 ﻿# APU-Example #0 - Basic mirror
 
 This example describes the reflector P4 program running on P4Edge APU with T4P4S. It implements a simple packet reflector. For every packet the switch receives it swaps the MAC and IP addresses, and sends the packet back to its origin.
+The source code of the example is available under [P4Edge examples](https://github.com/P4EDGE/examples/tree/main/basic_mirror).
 
 ## Testing with APU
 
