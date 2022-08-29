@@ -2,7 +2,7 @@
 
 In this example, we use the default settings of P4Edge as depicted in the following figure:
 
-![Default settings of P4Edge](./img/l2switch_setupAPU.png)
+![Default settings of P4Edge](./img/l2switch_setup-APU.jpg)
 ![APU ports](./img/APU-Ports.png)
 
 This example is based on the P4 tutorial exercise called [calc](https://github.com/p4lang/tutorials/tree/master/exercises/calc).
