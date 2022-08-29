@@ -7,7 +7,7 @@ The source code of the example is available under [P4Edge examples](https://gith
 
 The following figure depicts the setup used in this example:
 
-![Default settings of P4Edge](./img/l2switch_setup-APU.png)
+![Default settings of P4Edge](./img/l2switch_setup-APU.jpg)
 ![APU ports](./img/APU-Ports.png)
 
 
