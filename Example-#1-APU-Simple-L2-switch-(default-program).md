@@ -10,7 +10,7 @@ P4 source code: [P4Edge examples](https://github.com/P4EDGE/examples/tree/main/b
 
 The following figure depicts the setup used in this example:
 
-![Default settings of P4Edge](./img/l2switch_setup-APU.png)
+![Default settings of P4Edge](https://user-images.githubusercontent.com/10487828/187144809-3968cfe7-2ed1-4d79-b7af-8a41c8041a83.jpg)
 ![APU ports](./img/APU-Ports.png)
 
 
