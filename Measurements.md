@@ -37,15 +37,25 @@ iperf -c 10.10.10.20 -P 20 -t 10
 
 ## Results
 
-|                   | Ping        | Ping        | Ping        | Ping        | Ping        | Ping        | Ping        | Ping        | Ping        | Ping        | Ping        | Ping        |    Iperf    |    Iperf    |    Iperf    |
-|-------------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|:-----------:|:-----------:|:-----------:|
-|                   |     ebpf    |     ebpf    |     ebpf    |     ebpf    |    t4p4s    |    t4p4s    |    t4p4s    |    t4p4s    | bmv2        | bmv2        | bmv2        | bmv2        |             |             |             |
-|                   | min         | avg         | max         | mdev        | min         | avg         | max         | mdev        | min         | avg         | max         | mdev        | ebpf        | t4p4s       | bmv2        |
-| Reflector         | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
-| Mirror            | 0,345       | 0,481       | 0,651       | 0,059       | 0,268       | 0,398       | 0,539       | 0,076       | N/A | N/A | N/A | N/A | 906Mbps     | 816Mbps     | N/A |
-| Calculator        | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
-| Traffic filter    | 0,381       | 0,497       | 0,591       | 0,055       | 0,223       | 0,404       | 0,675       | 0,107       | N/A | N/A | N/A | N/A | 905Mbps     | 576Mbps     | N/A |
-| L2fwd             | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
-| Stateful firewall | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
+### Ping
+|                         | ebpf  | ebpf  | ebpf  | ebpf   | t4p4s | t4p4s | t4p4s | t4p4s  | bmv2  | bmv2  | bmv2  | bmv2   |
+|-------------------------|-------|-------|-------|--------|-------|-------|-------|--------|-------|-------|-------|--------|
+|                         | _min_ | _avg_ | _max_ | _mdev_ | _min_ | _avg_ | _max_ | _mdev_ | _min_ | _avg_ | _max_ | _mdev_ |
+| **Reflector**           | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
+| **Mirror**              | 0,345 | 0,481 | 0,651 | 0,059  | 0,268 | 0,398 | 0,539 | 0,076  | N/A   | N/A   | N/A   | N/A    |
+| **Calculator**          | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
+| **Traffic   filter**    | 0,381 | 0,497 | 0,591 | 0,055  | 0,223 | 0,404 | 0,675 | 0,107  | N/A   | N/A   | N/A   | N/A    |
+| **L2fwd**               | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
+| **Stateful   firewall** | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
+
+### Iperf
+|                         | **ebpf** | **t4p4s** | **bmv2** |
+|-------------------------|:--------:|:---------:|:--------:|
+| **Reflector**           |    N/A   |    N/A    |    N/A   |
+| **Mirror**              |  906Mbps |  816Mbps  |    N/A   |
+| **Calculator**          |    N/A   |    N/A    |    N/A   |
+| **Traffic   filter**    |  905Mbps |  576Mbps  |    N/A   |
+| **L2fwd**               |    N/A   |    N/A    |    N/A   |
+| **Stateful   firewall** |    N/A   |    N/A    |    N/A   |
 
 # RPi measurements
