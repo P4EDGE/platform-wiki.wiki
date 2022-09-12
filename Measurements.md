@@ -17,15 +17,15 @@ The easiest way to test this program is to connect APU port 2 to port3 via a cab
 ### Ping
 ```
 ifconfig enp2s0 10.10.10.1/24
-apr -s 10.10.10.100 aa:aa:aa:bb:cc:dd
+arp -s 10.10.10.100 aa:aa:aa:bb:cc:dd
 
 ping 10.10.10.100
 ```
 
-### Ipref
+### Iperf
 ```
 ifconfig enp2s0 10.10.10.1/24
-apr -s 10.10.10.100 aa:aa:aa:bb:cc:dd
+arp -s 10.10.10.100 aa:aa:aa:bb:cc:dd
 
 iperf -s 10.10.10.1
 ```
@@ -41,21 +41,34 @@ iperf -c 10.10.10.20 -P 20 -t 10
 |                         | ebpf  | ebpf  | ebpf  | ebpf   | t4p4s | t4p4s | t4p4s | t4p4s  | bmv2  | bmv2  | bmv2  | bmv2   |
 |-------------------------|-------|-------|-------|--------|-------|-------|-------|--------|-------|-------|-------|--------|
 |                         | _min_ | _avg_ | _max_ | _mdev_ | _min_ | _avg_ | _max_ | _mdev_ | _min_ | _avg_ | _max_ | _mdev_ |
-| **Reflector**           | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
 | **Mirror**              | 0,345 | 0,481 | 0,651 | 0,059  | 0,268 | 0,398 | 0,539 | 0,076  | N/A   | N/A   | N/A   | N/A    |
-| **Calculator**          | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
 | **Traffic   filter**    | 0,381 | 0,497 | 0,591 | 0,055  | 0,223 | 0,404 | 0,675 | 0,107  | N/A   | N/A   | N/A   | N/A    |
-| **L2fwd**               | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
+| **L2 switch**           | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
 | **Stateful   firewall** | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    | N/A   | N/A   | N/A   | N/A    |
 
 ### Iperf
 |                         | **ebpf** | **t4p4s** | **bmv2** |
 |-------------------------|:--------:|:---------:|:--------:|
-| **Reflector**           |    N/A   |    N/A    |    N/A   |
 | **Mirror**              |  906Mbps |  816Mbps  |    N/A   |
-| **Calculator**          |    N/A   |    N/A    |    N/A   |
 | **Traffic   filter**    |  905Mbps |  576Mbps  |    N/A   |
-| **L2fwd**               |    N/A   |    N/A    |    N/A   |
+| **L2 switch**           |    N/A   |    N/A    |    N/A   |
 | **Stateful   firewall** |    N/A   |    N/A    |    N/A   |
 
 # RPi measurements
+## Results
+### Ping over ethernet
+|                         | t4p4s | t4p4s  | t4p4s  | t4p4s  | bmv2  | bmv2  | bmv2  | bmv2   |
+|-------------------------|------:|--------|--------|--------|-------|-------|-------|--------|
+|                         | _min_ | _avg_  | _max_  | _mdev_ | _min_ | _avg_ | _max_ | _mdev_ |
+| **Mirror**              |   N/A | N/A    | N/A    | N/A    | N/A   | N/A   | N/A   | N/A    |
+| **Traffic   filter**    | 8.744 | 12.605 | 16.129 | 2.190  | 2.078 | 4.415 | 5.085 | 1.018  |
+| **L2 switch**           | 8.722 | 12.248 | 15.896 | 2.361  | 2.146 | 2.334 | 2.545 | 0.104  |
+| **Stateful   firewall** | 4.813 | 10.337 | 15.905 | 3.086  | 1.573 | 1.850 | 3.118 | 0.271  |
+
+### Iperf over ethernet
+|                         | **t4p4s** | **bmv2** |
+|-------------------------|:---------:|:--------:|
+| **Mirror**              |    N/A    |   N/A    |
+| **Traffic   filter**    |  313Mbps  | 10.9Mbps |
+| **L2 switch**           |  154Mbps  | 40.1Mbps |
+| **Stateful   firewall** |  393Mbps  | 18.8Mbps |
