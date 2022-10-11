@@ -3,7 +3,7 @@
 * Installation guide
     * [Raspberry PI](Installation-Rpi)
     * [APU](Installation-APU)
-    * [Using eBPF backend](Running-examples-with-eBPF-backend)
+    * [Using eBPF backend on APU](Running-examples-with-eBPF-backend)
 * [Functions](Functions)
     * [Login](Functions#login-screen)
     * [Wireless Access Point](Functions#ap-page)
