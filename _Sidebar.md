@@ -26,5 +26,5 @@
     * [Calculator](./Example-%233-APU-Calculator)
     * [Traffic filter](./Example-%234-APU-Traffic-filter)
     * [Simple sensor control](./Example-%236---APU-sensor-control)
-* [Measurements](Measurements)
+* [Benchmarking Measurements](Measurements)
 * [Code of Conduct](Code-of-Conduct)
