@@ -4,7 +4,7 @@
     * [Raspberry PI](Installation-Rpi)
     * [APU](Installation-APU)
     * [Using eBPF backend on APU](Running-examples-with-eBPF-backend)
-* [Functions](Functions)
+* [WebUI Functions](Functions)
     * [Login](Functions#login-screen)
     * [Wireless Access Point](Functions#ap-page)
     * [Switch](Functions#switch-page)
